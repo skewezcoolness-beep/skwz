@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>skwz</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Tahoma, Verdana, sans-serif;
+        background: #3a6ea5; /* XP blue */
+        color: #000;
+    }
+
+    /* Center window */
+    .window {
+        width: 500px;
+        margin: 80px auto;
+        background: #ece9d8; /* XP light tan */
+        border: 2px solid #0a246a; /* XP dark blue border */
+        box-shadow: 0 0 15px rgba(0,0,0,0.4);
+    }
+
+    /* Title bar */
+    .title-bar {
+        background: linear-gradient(to bottom, #1d4e9e, #0a2a73);
+        padding: 6px 10px;
+        color: white;
+        font-weight: bold;
+        font-size: 14px;
+    }
+
+    .title-text {
+        display: inline-block;
+    }
+
+    /* Content area */
+    .content {
+        padding: 20px;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 28px;
+        margin-bottom: 10px;
+        color: #1d3f7c;
+    }
+
+    p.subtitle {
+        color: #333;
+        font-size: 14px;
+        margin-bottom: 25px;
+    }
+
+    /* XP-style buttons */
+    .link-btn {
+        display: block;
+        width: 80%;
+        margin: 10px auto;
+        padding: 10px;
+        background: #ece9d8;
+        border: 2px solid #bab5ab;
+        border-radius: 3px;
+        font-size: 15px;
+        text-decoration: none;
+        color: black;
+        box-shadow: inset 1px 1px 0 #fff, inset -1px -1px 0 #a3a3a3;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+
+    .link-btn:hover {
+        background: #fff;
+        border-color: #7a7a7a;
+    }
+
+    footer {
+        text-align: center;
+        margin-top: 35px;
+        color: #d0d0d0;
+        font-size: 13px;
+    }
+</style>
+
+</head>
+<body>
+
+<div class="window">
+    <div class="title-bar">
+        <span class="title-text">skwz - Homepage</span>
+    </div>
+
+    <div class="content">
+        <h1>Welcome to skwz</h1>
+        <p class="subtitle">Select a page to continue</p>
+
+        <a href="about.html" class="link-btn">About</a>
+        <a href="projects.html" class="link-btn">Projects</a>
+        <a href="fun.html" class="link-btn">Fun Stuff</a>
+        <a href="contact.html" class="link-btn">Contact</a>
+    </div>
+</div>
+
+<footer>
+    © 2025 skwz • Windows XP styled homepage
+</footer>
+
+</body>
+</html>
